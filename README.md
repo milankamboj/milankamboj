@@ -1,49 +1,32 @@
-<div align="center">
-  
-# Hi, I'm Milan Kamboj. 
+# Milan Kamboj
 
-**Building software that feels inevitable.**
+Software Engineer & Founder · Chandigarh, India
 
-<p align="center">
-  Software Engineer & Founder · Chandigarh, India
-</p>
-
-<br/>
-
-[![Website](https://img.shields.io/badge/milankamboj.com-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://milankamboj.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/milankamboj)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mmmiilaannn)
-
-</div>
-
-<br/>
-
-### ✦ About Me
-
-I am an independent software developer and product builder. My focus is on creating dynamic, AI-native interfaces and uncompromising cross-platform experiences. I believe the hardest part of engineering is not adding features—it is knowing what to leave out. 
-
-- 🚀 Currently building **[Filinker](https://milankamboj.com)** — an AI-native interface engine.
-- 💻 Specializing in **TypeScript, React, Next.js, and React Native**.
-- 📍 Based in **Chandigarh, India**.
-
-<br/>
-
-### ✦ Philosophy
-
-> *"Clarity is not the absence of complexity; it is the computational mastery of it."*
-
-Traditional software is static and transactional. I engineer applications that eliminate cognitive friction—building systems that are so mathematically and visually harmonious that they feel as if they had to be built exactly that way.
-
-<br/>
-
-### ✦ Connect
-
-I'm always open to discussing modern UI architecture, generative interfaces, or interesting product design challenges. 
-
-- **Portfolio & Blog:** [milankamboj.com](https://milankamboj.com)
-- **Professional Network:** [linkedin.com/in/milankamboj](https://www.linkedin.com/in/milankamboj)
+[Website](https://milankamboj.com) / [LinkedIn](https://www.linkedin.com/in/milankamboj) / [Instagram](https://instagram.com/mmmiilaannn)
 
 ---
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=milankamboj&label=Profile%20Views&color=000000&style=flat" alt="Profile Views" />
-</p>
+
+## Overview
+
+I am an independent software developer engineering high-performance, cross-platform applications. My work focuses on cognitive minimalism—building systems with such structural and visual harmony that they feel inevitable to the user.
+
+Currently, I am developing **Filinker**, an AI-native interface engine designed to generate dynamic, ephemeral user interfaces based on semantic intent.
+
+## Engineering Philosophy
+
+The highest form of engineering is the aggressive minimization of cognitive expenditure. Because the marginal cost of writing code is low, the default entropy of any codebase is feature accumulation. 
+
+I believe the hardest part of software development is not implementation, but ruthless editing. A mature architecture relies on deterministic topologies and strict semantic constraints rather than ad-hoc configurations.
+
+## Core Competencies
+
+- **Architecture:** Client-side hydration, state synchronization, ephemeral UI systems.
+- **Ecosystem:** TypeScript, React, Next.js, React Native.
+- **Design:** Semantic design systems, deterministic typography, interaction thermodynamics.
+
+## Contact & Links
+
+I am open to discussions regarding generative interfaces, systems architecture, and product design.
+
+- **Portfolio & Essays:** [milankamboj.com](https://milankamboj.com)
+- **Professional Network:** [linkedin.com/in/milankamboj](https://www.linkedin.com/in/milankamboj)
