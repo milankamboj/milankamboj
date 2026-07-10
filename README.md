@@ -1,4 +1,4 @@
-# Milan Kamboj
+# Milan KAMBOJ
 
 Software Engineer & Founder · Chandigarh, India
 
